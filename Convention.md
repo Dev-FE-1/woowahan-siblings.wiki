@@ -1,0 +1,21 @@
+## 커밋 컨벤션
+커밋은 다음 형태로 작성합니다.
+
+```
+👉 keyword: 커밋 메시지 #이슈 번호 
+```
+
+- feat: 새로운 기능 추가
+- fix: 버그 수정
+- docs: 문서 수정
+- settings: 프로젝트 세팅 관련
+- style: 코드 formatting, 세미콜론 누락 등 코드 자체의 변경이 없는 경우
+- refactor: 코드 리팩토링
+- test: 테스트 코드, 리팩토링 테스트 코드 추가
+- chore: 패키지 매니저 수정, 그 외 기타 수정 ex) .gitignore
+- design: CSS 등 사용자 UI 디자인 변경
+- comment: 필요한 주석 추가 및 변경
+- rename: 파일 또는 폴더 명을 수정하거나 옮기는 작업만 한 경우
+- remove: 파일을 삭제하는 작업만 한 경우
+- !BREAKING CHANGE: 커다란 API 변경사항이 있는 경우
+- !HOTFIX: 치명적인 버그를 급하게 고쳐야 하는 경우

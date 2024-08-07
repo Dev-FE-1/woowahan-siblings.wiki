@@ -4,6 +4,9 @@
 - [[Git Rule]]
 - [[Convention]]
 
+# 문서
+- [[🔍 기능명세서]]
+
 # Git 가이드
 - [[🔧 이슈, 브랜치 만들기 가이드]]
 - [[👀 PR(Pull Request) 만들기 가이드]]
